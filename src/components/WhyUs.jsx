@@ -1,4 +1,4 @@
-import { Typography, Box, Grid } from "@mui/material";
+import { Container, Typography, Box, Grid } from "@mui/material";
 import { motion } from "framer-motion";
 
 const reasons = [
@@ -29,9 +29,8 @@ export default function WhyUs() {
 		<div id="why">
 			<Box
 				sx={{
-          py: 14,
-					background:
-						"linear-gradient(180deg,#0A1628 0%,#0d2540 100%)",
+					py: 14,
+					background: "linear-gradient(180deg,#0A1628 0%,#0d2540 100%)",
 					position: "relative",
 					overflow: "hidden",
 				}}
@@ -46,14 +45,13 @@ export default function WhyUs() {
 						width: 700,
 						height: 300,
 						borderRadius: "50%",
-						background:
-							"radial-gradient(circle,rgba(192,132,252,0.07),transparent 70%)",
+						background: "radial-gradient(circle,rgba(192,132,252,0.07),transparent 70%)",
 						filter: "blur(60px)",
 						pointerEvents: "none",
 					}}
 				/>
 
-				<Box sx={{ position: "relative", zIndex: 1, px: { xs: 3, sm: 6, md: 10 } }}>
+				<Container sx={{ position: "relative", zIndex: 1 }}>
 					<Box textAlign="center" mb={10}>
 						<Typography
 							variant="overline"
@@ -172,7 +170,7 @@ export default function WhyUs() {
 							</Grid>
 						))}
 					</Grid>
-				</Box>
+				</Container>
 			</Box>
 		</div>
 	);

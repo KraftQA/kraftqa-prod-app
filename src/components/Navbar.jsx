@@ -39,9 +39,8 @@ export default function Navbar() {
         <Toolbar
           sx={{
             justifyContent: "space-between",
-            px: { xs: 3, sm: 6, md: 10 },
+            px: { xs: 2, md: 6 },
             py: 1,
-            width: "100%",
           }}
         >
           {/* Logo */}

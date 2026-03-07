@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Typography, Box, Button, Stack } from "@mui/material";
+import { Container, Typography, Box, Button, Stack } from "@mui/material";
 import OnboardModal from "./OnboardModal";
 
 export default function Footer() {
@@ -7,20 +7,18 @@ export default function Footer() {
 
   return (
     <>
-      {/* CTA Band - full width, no Container wrapper for background */}
+      {/* CTA Band */}
       <Box
         sx={{
           py: 10,
-          width: "100%",
           background:
             "linear-gradient(135deg,rgba(56,189,248,0.07),rgba(192,132,252,0.07))",
           borderTop: "1px solid rgba(56,189,248,0.1)",
           borderBottom: "1px solid rgba(56,189,248,0.1)",
-          textAlign: "left",
-          px: { xs: 3, sm: 6, md: 10 },
+          textAlign: "center",
         }}
       >
-        <Box sx={{ maxWidth: 560 }}>
+        <Container maxWidth="sm">
           <Typography
             variant="h4"
             fontWeight={800}
@@ -72,51 +70,46 @@ export default function Footer() {
           >
             🚀 Onboard Today
           </Button>
-        </Box>
+        </Container>
       </Box>
 
-      {/* Footer bar - full width */}
-      <Box
-        sx={{
-          py: 4,
-          width: "100%",
-          background: "#0A1628",
-          px: { xs: 3, sm: 6, md: 10 },
-        }}
-      >
-        <Stack
-          direction={{ xs: "column", sm: "row" }}
-          justifyContent="space-between"
-          alignItems="center"
-          gap={2}
-        >
-          <Typography
-            variant="body2"
-            sx={{
-              color: "rgba(255,255,255,0.35)",
-              fontSize: 13,
-            }}
+      {/* Footer bar */}
+      <Box sx={{ py: 4, background: "#0A1628" }}>
+        <Container>
+          <Stack
+            direction={{ xs: "column", sm: "row" }}
+            justifyContent="space-between"
+            alignItems="center"
+            gap={2}
           >
-            &copy; {new Date().getFullYear()} KraftQA. All rights reserved.
-          </Typography>
-          <Stack direction="row" spacing={3}>
-            {["Privacy", "Terms", "Contact"].map((l) => (
-              <Typography
-                key={l}
-                variant="body2"
-                sx={{
-                  color: "rgba(255,255,255,0.35)",
-                  fontSize: 13,
-                  cursor: "pointer",
-                  "&:hover": { color: "#38bdf8" },
-                  transition: "color 0.2s",
-                }}
-              >
-                {l}
-              </Typography>
-            ))}
+            <Typography
+              variant="body2"
+              sx={{
+                color: "rgba(255,255,255,0.35)",
+                fontSize: 13,
+              }}
+            >
+              &copy; {new Date().getFullYear()} KraftQA. All rights reserved.
+            </Typography>
+            <Stack direction="row" spacing={3}>
+              {["Privacy", "Terms", "Contact"].map((l) => (
+                <Typography
+                  key={l}
+                  variant="body2"
+                  sx={{
+                    color: "rgba(255,255,255,0.35)",
+                    fontSize: 13,
+                    cursor: "pointer",
+                    "&:hover": { color: "#38bdf8" },
+                    transition: "color 0.2s",
+                  }}
+                >
+                  {l}
+                </Typography>
+              ))}
+            </Stack>
           </Stack>
-        </Stack>
+        </Container>
       </Box>
 
       <OnboardModal open={open} onClose={() => setOpen(false)} />

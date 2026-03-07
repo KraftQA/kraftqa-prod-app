@@ -1,4 +1,4 @@
-import { Typography, Grid, Card, Box, LinearProgress } from "@mui/material";
+import { Container, Typography, Grid, Card, Box, LinearProgress } from "@mui/material";
 import { motion } from "framer-motion";
 
 const stats = [
@@ -10,8 +10,8 @@ const stats = [
 export default function Reports() {
 	return (
 		<div id="reports">
-      <Box sx={{ py: 14, background: "linear-gradient(180deg,#0A1628 0%,#0d2540 100%)", width: "100%" }}>
-				<Box sx={{ px: { xs: 3, sm: 6, md: 10 } }}>
+			<Box sx={{ py: 14, background: "linear-gradient(180deg,#0A1628 0%,#0d2540 100%)" }}>
+				<Container>
 					<Box textAlign="center" mb={10}>
 						<Typography variant="overline" sx={{ color: "#818cf8", fontWeight: 700, letterSpacing: 3, fontSize: 12 }}>
 							ANALYTICS
@@ -106,7 +106,7 @@ export default function Reports() {
 							</motion.div>
 						</Grid>
 					</Grid>
-				</Box>
+				</Container>
 			</Box>
 		</div>
 	);

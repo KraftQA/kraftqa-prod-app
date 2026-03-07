@@ -1,4 +1,4 @@
-import { Typography, Box, Grid } from "@mui/material";
+import { Container, Typography, Box, Grid } from "@mui/material";
 import { motion } from "framer-motion";
 
 const steps = [
@@ -13,8 +13,8 @@ const steps = [
 export default function Process() {
   return (
     <div id="process">
-      <Box sx={{ py: 14, background: "linear-gradient(180deg,#0d2540 0%,#0A1628 100%)", width: "100%" }}>
-          <Box sx={{ px: { xs: 3, sm: 6, md: 10 } }}>
+      <Box sx={{ py: 14, background: "linear-gradient(180deg,#0d2540 0%,#0A1628 100%)" }}>
+        <Container>
           <Box textAlign="center" mb={10}>
             <Typography variant="overline" sx={{ color: "#c084fc", fontWeight: 700, letterSpacing: 3, fontSize: 12 }}>
               HOW WE WORK
@@ -85,8 +85,8 @@ export default function Process() {
               </Grid>
             ))}
           </Grid>
-          </Box>
-        </Box>
+        </Container>
+      </Box>
     </div>
   );
 }

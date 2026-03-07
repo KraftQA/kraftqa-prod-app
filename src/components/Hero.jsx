@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Typography, Button, Stack, Box, Chip } from "@mui/material";
+import { Container, Typography, Button, Stack, Box, Chip } from "@mui/material";
 import { motion } from "framer-motion";
 import OnboardModal from "./OnboardModal";
 
@@ -31,7 +31,7 @@ export default function Hero() {
           filter: "blur(60px)", pointerEvents: "none",
         }} />
 
-        <Box maxWidth={false} disableGutters sx={{ textAlign: "center", position: "relative", zIndex: 1, py: 10, px: { xs: 3, sm: 6, md: 10 }, width: "100%" }}>
+        <Container sx={{ textAlign: "center", position: "relative", zIndex: 1, py: 10 }}>
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
 
             <Chip
@@ -92,7 +92,7 @@ export default function Hero() {
                 onClick={() => setOpen(true)}
                 sx={{
                   background: "linear-gradient(135deg,#38bdf8,#818cf8)",
-                  color: "#071826",
+                  color: "#0A1628",
                   fontWeight: 700,
                   fontSize: 16,
                   px: 5,
@@ -144,7 +144,7 @@ export default function Hero() {
             </Stack>
 
           </motion.div>
-        </Box>
+        </Container>
       </Box>
 
       <OnboardModal open={open} onClose={() => setOpen(false)} />
